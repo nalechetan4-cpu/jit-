@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Smart Agriculture Advisor – AI-powered crop management, weather insights, government schemes, and personalized farming solutions for modern farmers."/>
+  <title>Smart Agriculture Advisor | AI-Powered Farming Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NEWS TICKER -->
+  <div class="news-ticker" id="news-ticker">
+    <div class="ticker-label">
+      <span class="ticker-icon">📢</span>
+      <span>LATEST SCHEMES</span>
+    </div>
+    <div class="ticker-track-wrapper">
+      <div class="ticker-track" id="ticker-track">
+        <span class="ticker-item"><a href="#schemes">🌾 PM-KISAN: ₹6000/year direct benefit transfer – Apply Now</a></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item"><a href="#schemes">💧 PMKSY: 50% subsidy on drip irrigation equipment – Check Eligibility</a></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item"><a href="#schemes">🌱 PMFBY: Crop Insurance scheme enrollment open till June 30 – Enroll Today</a></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item"><a href="#schemes">🚜 SMAM: 50–80% subsidy on farm machinery – Explore Scheme</a></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item"><a href="#schemes">🏦 KCC: Kisan Credit Card – Loans up to ₹3 Lakh at 4% interest – Apply</a></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item"><a href="#schemes">🌿 Paramparagat Krishi Vikas Yojana: Organic farming incentives – Register</a></span>
+        <span class="ticker-sep">|</span>
+        <span class="ticker-item"><a href="#schemes">☀️ PM-Kusum: 90% subsidy on solar pumps for irrigation – Know More</a></span>
+        <span class="ticker-sep">|</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand">
+        <span class="brand-icon">🌿</span>
+        <div class="brand-text">
+          <span class="brand-name">AgriAdvisor</span>
+          <span class="brand-tagline">Smart Farming Platform</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#advisor" class="nav-link">Crop Advisor</a></li>
+        <li><a href="#weather" class="nav-link">Weather</a></li>
+        <li><a href="#schemes" class="nav-link">Schemes</a></li>
+        <li><a href="#market" class="nav-link">Market Prices</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#advisor" class="btn btn-primary" id="get-advice-btn">Get Free Advice</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        AI-Powered Agriculture Platform
+      </div>
+      <h1 class="hero-title">
+        Grow Smarter,<br/>
+        <span class="hero-highlight">Harvest Better</span>
+      </h1>
+      <p class="hero-desc">
+        Personalized crop recommendations, real-time weather insights, government scheme alerts, and expert farming guidance — all in one place.
+      </p>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">2.5M+</span>
+          <span class="stat-lbl">Farmers Helped</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">98%</span>
+          <span class="stat-lbl">Accuracy Rate</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">150+</span>
+          <span class="stat-lbl">Crop Varieties</span>
+        </div>
+      </div>
+      <div class="hero-cta">
+        <a href="#advisor" class="btn btn-primary btn-lg">🌱 Start Crop Advisor</a>
+        <a href="#features" class="btn btn-outline btn-lg">Explore Features</a>
+      </div>
+    </div>
+    <div class="hero-cards">
+      <div class="float-card float-card-1">
+        <span class="fc-icon">🌡️</span>
+        <div>
+          <div class="fc-label">Today's Temp</div>
+          <div class="fc-value">28°C – Ideal</div>
+        </div>
+      </div>
+      <div class="float-card float-card-2">
+        <span class="fc-icon">💧</span>
+        <div>
+          <div class="fc-label">Soil Moisture</div>
+          <div class="fc-value">72% – Optimal</div>
+        </div>
+      </div>
+      <div class="float-card float-card-3">
+        <span class="fc-icon">🚨</span>
+        <div>
+          <div class="fc-label">Pest Alert</div>
+          <div class="fc-value">Low Risk</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-arrow"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- FEATURES SECTION -->
+  <section class="section features-section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why Choose Us</span>
+        <h2 class="section-title">Everything Your Farm Needs</h2>
+        <p class="section-sub">From soil analysis to market prices — a complete ecosystem for modern agriculture.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" tabindex="0">
+          <div class="feature-icon-wrap" style="--icon-color:#10b981">🌾</div>
+          <h3>AI Crop Advisor</h3>
+          <p>Get personalized crop recommendations based on your soil type, location, season, and historical yield data.</p>
+          <a href="#advisor" class="feature-link">Try Advisor →</a>
+        </div>
+        <div class="feature-card" tabindex="0">
+          <div class="feature-icon-wrap" style="--icon-color:#3b82f6">🌤️</div>
+          <h3>Weather Insights</h3>
+          <p>Hyper-local 7-day forecasts, monsoon predictions, and irrigation scheduling powered by satellite data.</p>
+          <a href="#weather" class="feature-link">Check Weather →</a>
+        </div>
+        <div class="feature-card" tabindex="0">
+          <div class="feature-icon-wrap" style="--icon-color:#f59e0b">💰</div>
+          <h3>Market Prices</h3>
+          <p>Live mandi prices for 150+ crops, price trend charts, and best-time-to-sell recommendations.</p>
+          <a href="#market" class="feature-link">View Prices →</a>
+        </div>
+        <div class="feature-card" tabindex="0">
+          <div class="feature-icon-wrap" style="--icon-color:#8b5cf6">🏛️</div>
+          <h3>Government Schemes</h3>
+          <p>Stay updated on subsidies, loans, insurance schemes and check your eligibility with a single click.</p>
+          <a href="#schemes" class="feature-link">Browse Schemes →</a>
+        </div>
+        <div class="feature-card" tabindex="0">
+          <div class="feature-icon-wrap" style="--icon-color:#ef4444">🐛</div>
+          <h3>Pest & Disease Alerts</h3>
+          <p>AI-powered photo diagnosis for crop diseases and pests, with organic and chemical treatment plans.</p>
+          <a href="#advisor" class="feature-link">Detect Now →</a>
+        </div>
+        <div class="feature-card" tabindex="0">
+          <div class="feature-icon-wrap" style="--icon-color:#06b6d4">📊</div>
+          <h3>Farm Analytics</h3>
+          <p>Track yield history, input costs, profit margins, and generate detailed farm performance reports.</p>
+          <a href="#" class="feature-link">View Analytics →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CROP ADVISOR SECTION -->
+  <section class="section advisor-section" id="advisor">
+    <div class="container">
+      <div class="advisor-layout">
+        <div class="advisor-info">
+          <span class="section-tag">AI Powered</span>
+          <h2 class="section-title">Smart Crop Advisor</h2>
+          <p class="section-sub">Tell us about your farm and get instant, personalized crop recommendations powered by machine learning and expert agronomy.</p>
+          <ul class="advisor-benefits">
+            <li><span class="benefit-icon">✅</span> Best crops for your soil & climate</li>
+            <li><span class="benefit-icon">✅</span> Optimal sowing and harvest calendar</li>
+            <li><span class="benefit-icon">✅</span> Fertilizer & irrigation schedule</li>
+            <li><span class="benefit-icon">✅</span> Expected yield & profit estimate</li>
+            <li><span class="benefit-icon">✅</span> Risk assessment & pest alerts</li>
+          </ul>
+          <div class="advisor-trust">
+            <div class="trust-item">
+              <strong>4.9/5</strong>
+              <span>Farmer Rating</span>
+            </div>
+            <div class="trust-item">
+              <strong>30 sec</strong>
+              <span>To Get Results</span>
+            </div>
+            <div class="trust-item">
+              <strong>Free</strong>
+              <span>Always</span>
+            </div>
+          </div>
+        </div>
+        <div class="advisor-form-card">
+          <h3 class="form-title">🌱 Get Your Crop Recommendation</h3>
+          <form class="advisor-form" id="advisor-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="state">State / Region</label>
+                <select id="state" name="state" required>
+                  <option value="">Select State</option>
+                  <option>Punjab</option>
+                  <option>Haryana</option>
+                  <option>Uttar Pradesh</option>
+                  <option>Maharashtra</option>
+                  <option>Karnataka</option>
+                  <option>Tamil Nadu</option>
+                  <option>Rajasthan</option>
+                  <option>Gujarat</option>
+                  <option>West Bengal</option>
+                  <option>Andhra Pradesh</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="land">Land Area (acres)</label>
+                <input type="number" id="land" name="land" placeholder="e.g. 5" min="0.1" step="0.1" required/>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="soil">Soil Type</label>
+                <select id="soil" name="soil" required>
+                  <option value="">Select Soil Type</option>
+                  <option>Alluvial Soil</option>
+                  <option>Black (Regur) Soil</option>
+                  <option>Red & Yellow Soil</option>
+                  <option>Laterite Soil</option>
+                  <option>Sandy Soil</option>
+                  <option>Clay Soil</option>
+                  <option>Loamy Soil</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="season">Season</label>
+                <select id="season" name="season" required>
+                  <option value="">Select Season</option>
+                  <option>Kharif (Jun–Oct)</option>
+                  <option>Rabi (Nov–Mar)</option>
+                  <option>Zaid (Mar–Jun)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="water">Water Source</label>
+                <select id="water" name="water">
+                  <option value="">Select Source</option>
+                  <option>Canal Irrigation</option>
+                  <option>Tube Well / Borewell</option>
+                  <option>Rainwater (Rainfed)</option>
+                  <option>River / Lake</option>
+                  <option>Drip / Sprinkler</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="budget">Budget (₹)</label>
+                <input type="number" id="budget" name="budget" placeholder="e.g. 50000" min="0"/>
+              </div>
+            </div>
+            <div class="form-group full-width">
+              <label for="notes">Additional Notes (optional)</label>
+              <textarea id="notes" name="notes" rows="3" placeholder="e.g. Previously grew wheat, have access to organic compost..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+              <span id="btn-text">🔍 Analyze & Get Recommendations</span>
+              <span id="btn-loader" class="hidden">⏳ Analyzing your farm data...</span>
+            </button>
+          </form>
+          <div class="form-result hidden" id="form-result">
+            <div class="result-header">
+              <span class="result-icon">🎉</span>
+              <h4>Your Top Recommendations</h4>
+            </div>
+            <div class="result-crops" id="result-crops"></div>
+            <p class="result-note">📞 Call our agri-expert at <strong>1800-180-1551</strong> for detailed guidance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEATHER SECTION -->
+  <section class="section weather-section" id="weather">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag light-tag">Live Data</span>
+        <h2 class="section-title">Weather Forecast</h2>
+        <p class="section-sub">Hyper-local 7-day weather outlook to plan your farm activities.</p>
+      </div>
+      <div class="weather-main-card">
+        <div class="weather-current">
+          <div class="weather-location">
+            <span>📍</span>
+            <span id="weather-loc">Amritsar, Punjab</span>
+            <button class="change-loc-btn" id="change-loc-btn">Change</button>
+          </div>
+          <div class="weather-today">
+            <div class="weather-big-icon">🌤️</div>
+            <div class="weather-today-info">
+              <div class="weather-temp">28°C</div>
+              <div class="weather-desc">Partly Cloudy – Good for fieldwork</div>
+              <div class="weather-meta-row">
+                <span>💧 Humidity: 65%</span>
+                <span>💨 Wind: 12 km/h</span>
+                <span>☁️ Rain Chance: 20%</span>
+              </div>
+            </div>
+          </div>
+          <div class="weather-farming-tip">
+            🌾 <strong>Farming Tip:</strong> Ideal conditions for spraying pesticides. Wind speed is within safe limits.
+          </div>
+        </div>
+        <div class="weather-forecast">
+          <h4 class="forecast-title">7-Day Outlook</h4>
+          <div class="forecast-grid" id="forecast-grid"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOVERNMENT SCHEMES -->
+  <section class="section schemes-section" id="schemes">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Policy Updates</span>
+        <h2 class="section-title">Government Schemes & Subsidies</h2>
+        <p class="section-sub">Discover the latest central and state government programs to boost your farming income.</p>
+      </div>
+      <div class="schemes-filter">
+        <button class="filter-btn active" data-filter="all">All Schemes</button>
+        <button class="filter-btn" data-filter="subsidy">Subsidies</button>
+        <button class="filter-btn" data-filter="insurance">Insurance</button>
+        <button class="filter-btn" data-filter="loan">Loans & Credit</button>
+        <button class="filter-btn" data-filter="technology">Technology</button>
+      </div>
+      <div class="schemes-grid" id="schemes-grid"></div>
+    </div>
+  </section>
+
+  <!-- MARKET PRICES -->
+  <section class="section market-section" id="market">
+    <div class="container">
+      <div class="section-header light">
+        <span class="section-tag light-tag">Live Mandi</span>
+        <h2 class="section-title">Today's Market Prices</h2>
+        <p class="section-sub">Real-time mandi prices across major agricultural hubs in India.</p>
+      </div>
+      <div class="market-table-wrapper">
+        <div class="market-search-row">
+          <input type="text" id="crop-search" placeholder="🔍 Search crop..." class="market-search"/>
+          <select id="market-state-filter" class="market-select">
+            <option value="all">All States</option>
+            <option>Punjab</option>
+            <option>Haryana</option>
+            <option>Maharashtra</option>
+            <option>Uttar Pradesh</option>
+          </select>
+        </div>
+        <div class="market-table-scroll">
+          <table class="market-table">
+            <thead>
+              <tr>
+                <th>Crop</th>
+                <th>Variety</th>
+                <th>Mandi</th>
+                <th>State</th>
+                <th>Price (₹/Qtl)</th>
+                <th>MSP (₹/Qtl)</th>
+                <th>Trend</th>
+              </tr>
+            </thead>
+            <tbody id="market-tbody"></tbody>
+          </table>
+        </div>
+        <p class="market-note">* Prices updated as of today 6:00 AM IST. MSP = Minimum Support Price (2025-26).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Need Expert Help?</h2>
+          <p>Our team of agri-experts and soil scientists are just a call away. Get personalized guidance for your specific farming needs.</p>
+          <div class="contact-methods">
+            <div class="contact-method">
+              <span class="cm-icon">📞</span>
+              <div>
+                <strong>Kisan Call Center</strong>
+                <span>1800-180-1551 (Free, 24×7)</span>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="cm-icon">📧</span>
+              <div>
+                <strong>Email Support</strong>
+                <span>help@agriadvisor.in</span>
+              </div>
+            </div>
+            <div class="contact-method">
+              <span class="cm-icon">💬</span>
+              <div>
+                <strong>WhatsApp</strong>
+                <span>+91 98765 43210</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form-card" id="contact-form">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <label for="c-name">Full Name</label>
+            <input type="text" id="c-name" placeholder="Your full name" required/>
+          </div>
+          <div class="form-group">
+            <label for="c-phone">Phone Number</label>
+            <input type="tel" id="c-phone" placeholder="+91 XXXXX XXXXX" required/>
+          </div>
+          <div class="form-group">
+            <label for="c-msg">Message</label>
+            <textarea id="c-msg" rows="4" placeholder="Describe your farming query..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message 📤</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">🌿 AgriAdvisor</div>
+          <p>Empowering India's farmers with technology, data, and expert knowledge for a prosperous agricultural future.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+            <a href="#" aria-label="YouTube">📺</a>
+            <a href="#" aria-label="Instagram">📷</a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4>Platform</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#advisor">Crop Advisor</a></li>
+            <li><a href="#weather">Weather</a></li>
+            <li><a href="#market">Market Prices</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Government</h4>
+          <ul>
+            <li><a href="#schemes">PM-KISAN</a></li>
+            <li><a href="#schemes">PMFBY Insurance</a></li>
+            <li><a href="#schemes">Kisan Credit Card</a></li>
+            <li><a href="#schemes">PMKSY</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#contact">Contact Us</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AgriAdvisor. Made with 💚 for India's Farmers. | Data sources: eNAM, IMD, Ministry of Agriculture</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
